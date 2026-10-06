@@ -1,0 +1,37 @@
+# Sunucine : compile le moteur PS2 Play!.js (Play.js + Play.wasm) et le met à disposition en téléchargement.
+# À placer dans TA copie (fork) de github.com/jpd002/Play- , sous .github/workflows/sunucine-play-js.yaml
+# Inspiré de la recette officielle .github/workflows/build-js.yaml du projet Play! (licence BSD).
+name: Sunucine - compiler Play!.js
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Installer Emscripten
+      uses: emscripten-core/setup-emsdk@v16
+      with:
+        version: 4.0.1
+    - name: Installer Ninja
+      run: |
+        sudo apt update
+        sudo apt install -y ninja-build
+    - name: Récupérer le code
+      uses: actions/checkout@v7
+      with:
+        submodules: recursive
+        fetch-depth: 0
+    - name: Préparer la compilation
+      run: emcmake cmake --preset wasm-ninja
+    - name: Compiler le moteur
+      run: cmake --build --preset wasm-ninja-release --target Play
+    - name: Mettre le moteur à disposition
+      uses: actions/upload-artifact@v4
+      with:
+        name: moteur-play-js
+        path: |
+          build_cmake/build/wasm-ninja/Source/ui_js/Release/Play.js
+          build_cmake/build/wasm-ninja/Source/ui_js/Release/Play.wasm
+        if-no-files-found: error
