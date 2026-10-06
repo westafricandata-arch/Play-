@@ -1,4 +1,6 @@
 #include <cstdio>
+#include <atomic>
+#include <cstdint>
 #include <emscripten/bind.h>
 #include "Ps2VmJs.h"
 #include "GSH_OpenGLJs.h"
@@ -10,6 +12,10 @@
 
 CPs2VmJs* g_virtualMachine = nullptr;
 CGSHandler::NewFrameEvent::Connection g_gsNewFrameConnection;
+//Sunucine : temps d'attente du processeur PS2 (EE), additionné à chaque image
+CPS2VM::NewFrameEvent::Connection g_vmNewFrameConnection;
+std::atomic<int64_t> g_eeTotalTicks{0};
+std::atomic<int64_t> g_eeIdleTicks{0};
 EMSCRIPTEN_WEBGL_CONTEXT_HANDLE g_context = 0;
 std::shared_ptr<CInputProviderEmscripten> g_inputProvider;
 CSH_OpenAL* g_soundHandler = nullptr;
@@ -109,6 +115,12 @@ extern "C" void initVm()
 	}
 
 	g_gsNewFrameConnection = g_virtualMachine->GetGSHandler()->OnNewFrame.Connect(std::bind(&CStatsManager::OnGsNewFrame, &CStatsManager::GetInstance(), std::placeholders::_1));
+	//Sunucine : on recopie la mesure d'occupation du processeur PS2 avant sa remise à zéro (à chaque image)
+	g_vmNewFrameConnection = g_virtualMachine->OnNewFrame.Connect([]() {
+		auto info = g_virtualMachine->GetCpuUtilisationInfo();
+		g_eeTotalTicks += info.eeTotalTicks;
+		g_eeIdleTicks += info.eeIdleTicks;
+	});
 
 	EMSCRIPTEN_RESULT result = EMSCRIPTEN_RESULT_SUCCESS;
 
@@ -139,6 +151,23 @@ void clearStats()
 	CStatsManager::GetInstance().ClearStats();
 }
 
+//Sunucine : fréquence du processeur PS2 simulé (ex. 80/100 = 80 %), comme le réglage « EE Cycle Rate » de PCSX2
+void setEeFrequencyScale(int numerator, int denominator)
+{
+	if(g_virtualMachine && (numerator > 0) && (denominator > 0))
+	{
+		g_virtualMachine->SetEeFrequencyScale(numerator, denominator);
+	}
+}
+
+//Sunucine : pourcentage du temps où le processeur PS2 attendait sans rien faire, depuis le dernier appel (-1 si aucune mesure)
+int getEeIdlePercent()
+{
+	int64_t total = g_eeTotalTicks.exchange(0);
+	int64_t idle = g_eeIdleTicks.exchange(0);
+	return (total > 0) ? static_cast<int>((idle * 100) / total) : -1;
+}
+
 EMSCRIPTEN_BINDINGS(Play)
 {
 	using namespace emscripten;
@@ -147,4 +176,6 @@ EMSCRIPTEN_BINDINGS(Play)
 	function("bootDiscImage", &bootDiscImage);
 	function("getFrames", &getFrames);
 	function("clearStats", &clearStats);
+	function("setEeFrequencyScale", &setEeFrequencyScale);
+	function("getEeIdlePercent", &getEeIdlePercent);
 }
