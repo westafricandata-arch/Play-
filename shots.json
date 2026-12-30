@@ -1,87 +1,222 @@
 {
-  "resolution": "480p (faster)",
-  "characters": {
-    "grace": "grace.png",
-    "yann": "yann.png",
-    "kouassi": "kouassi.png",
-    "clarisse": "clarisse.png"
+ "resolution": "480p (faster)",
+ "hd_refine": true,
+ "episode_name": "fruit_ep01",
+ "characters": {
+  "mia": "mia.png",
+  "ace": "ace.png",
+  "pina": "pina.png",
+  "sherry": "sherry.png",
+  "bobby": "bobby.png",
+  "avo": "avo.png"
+ },
+ "descriptions": {
+  "mia": "Mia Mango, a young adult maid with a ripe golden-orange mango head, big warm brown eyes, small leaf on top, light blue maid dress with white apron, gold half-heart necklace",
+  "ace": "Ace Pineapple, a handsome young man with a pineapple head, green spiky crown, short beard, ivory linen suit, white open shirt, silver watch",
+  "pina": "Madame Pina Pineapple, a stern rich matriarch with an old pineapple head, tall green crown, cold eyes, emerald and gold embroidered gown, gold fan",
+  "sherry": "Sherry Cherry, a glamorous young woman with a glossy red cherry head and long green stem, red satin dress, diamond earrings, pink phone",
+  "bobby": "Bobby Banana, a clumsy funny butler with a yellow banana head, huge smile, crooked bow tie, black tailcoat, stained white apron, sandwich",
+  "avo": "Grandpa Avo, an old wise gardener with a wrinkled dark green avocado head, white mustache, straw hat, plaid shirt, dirty overalls, pruning shears"
+ },
+ "shots": [
+  {
+   "subjects": [
+    "pina"
+   ],
+   "duration": "3 s (73 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Extreme close-up: Image 1 snaps her gold fan shut, eyes blazing, points straight at the camera and screams: \"THIEF!\" Guests behind her gasp. Fast snap zoom in. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
   },
-  "descriptions": {
-    "grace": "Grace, a 24-year-old Ivorian woman with deep brown skin, oval face, dark almond eyes, black twists tied in a low bun, light blue maid dress with a white apron, small gold stud earrings",
-    "yann": "Yann, a tall 28-year-old Ivorian man with dark skin, strong jawline, short fade haircut, thin groomed beard, ivory suit with a white open-collar shirt, silver watch",
-    "kouassi": "Madame Kouassi, a stern 55-year-old Ivorian woman with dark skin, high cheekbones, cold eyes, emerald green and gold boubou, tall emerald head wrap, heavy gold jewelry",
-    "clarisse": "Clarisse, a glamorous 26-year-old Ivorian woman with dark brown skin, long straight black hair, red satin evening dress, diamond earrings"
+  {
+   "subjects": [
+    "mia"
+   ],
+   "duration": "3 s (73 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 frozen holding a silver tray, the champagne glasses trembling, eyes wide with shock, whispers: \"It wasn't me...\" Guests around her stare and raise their phones. Quick whip pan onto her. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
   },
-  "shots": [
-    {
-      "subjects": [
-        "grace"
-      ],
-      "duration": "5 s (121 frames)",
-      "action": "Night gala in the grand living room of a luxury villa in Abidjan: crystal chandelier, white marble floor, elegant blurred guests. Image 1 walks carefully through the crowd carrying a silver tray full of champagne glasses, eyes focused on the tray. Warm golden light, slow push in. A soft young female narrator voice says in English: \"My name is Grace. That night, my life changed forever.\" Party chatter, soft elegant music. Hyper-realistic cinematic 3D CG, sharp detailed faces, natural eye contact, vertical framing. Everyone speaks English only. No subtitles, no text."
-    },
-    {
-      "subjects": [
-        "grace",
-        "yann"
-      ],
-      "duration": "8 s (193 frames)",
-      "action": "Same luxury villa gala at night. Image 2 turns around and bumps into Image 1; champagne splashes across his ivory jacket. Image 1 looks at him in panic and says in English: \"I'm so sorry, sir!\" Image 2 looks down at the stain, then looks straight into her eyes, smiles kindly and says in English: \"It's fine. It's just champagne.\" Medium two-shot, warm golden light. The crowd gasps softly. Hyper-realistic cinematic 3D CG, sharp detailed faces, natural eye contact, vertical framing. Everyone speaks English only. No subtitles, no text."
-    },
-    {
-      "subjects": [
-        "kouassi",
-        "grace"
-      ],
-      "duration": "5 s (121 frames)",
-      "action": "Same luxury villa gala at night. Low-angle shot: Image 1 marches up to Image 2, glaring directly at her face, points at the door and shouts in English: \"You! Get out. You're fired!\" Image 2 looks down at the floor, holding an empty silver tray. Hard warm light from above, the room falls silent. Hyper-realistic cinematic 3D CG, sharp detailed faces, natural eye contact, vertical framing. Everyone speaks English only. No subtitles, no text."
-    },
-    {
-      "subjects": [
-        "yann",
-        "kouassi"
-      ],
-      "duration": "5 s (121 frames)",
-      "action": "Same luxury villa gala at night. Image 1 steps in front of the maid, faces Image 2, looks his mother straight in the eyes, raises one hand calmly and says firmly in English: \"Mom, stop. It was my fault.\" Image 2 stares at him, her anger turning into shock. Guests whisper. Warm golden light, slow push in on Image 1. Hyper-realistic cinematic 3D CG, sharp detailed faces, natural eye contact, vertical framing. Everyone speaks English only. No subtitles, no text."
-    },
-    {
-      "subjects": [
-        "grace"
-      ],
-      "duration": "5 s (121 frames)",
-      "action": "Close-up of Image 1 at the luxury villa gala at night, golden chandelier bokeh behind her. She stares at the young man off-screen, eyes wide with shock, and whispers in English: \"He's her son?\" Rembrandt lighting, shallow depth of field, very slow push in. One dramatic piano note, then silence. Hyper-realistic cinematic 3D CG, sharp detailed faces, natural eye contact, vertical framing. Everyone speaks English only. No subtitles, no text."
-    },
-    {
-      "subjects": [
-        "grace",
-        "yann"
-      ],
-      "duration": "8 s (193 frames)",
-      "action": "Large kitchen of the luxury villa late at night, tropical rain on the window, one warm amber pendant lamp. Image 1 washes champagne glasses at the sink. Image 2, jacket off, white shirt sleeves rolled up, walks up beside her, picks up a towel, looks at her and says softly in English: \"Need some help?\" Image 1 turns to him, laughs and says in English: \"The boss's son doing the dishes?\" Warm amber light against cool blue rain light, tender music. Hyper-realistic cinematic 3D CG, sharp detailed faces, natural eye contact, vertical framing. Everyone speaks English only. No subtitles, no text."
-    },
-    {
-      "subjects": [
-        "yann",
-        "grace"
-      ],
-      "duration": "8 s (193 frames)",
-      "action": "Same villa kitchen at night, rain shadows on the wall. Image 1 (white shirt, sleeves rolled up) and Image 2 stand face to face at the sink, their fingers touching on the same champagne glass, looking into each other's eyes. Image 1 says gently in English: \"Nobody has made me laugh like this in years.\" He slowly leans closer, their faces almost touching, no kiss. Warm amber light, shallow depth of field, soft romantic music. Hyper-realistic cinematic 3D CG, sharp detailed faces, natural eye contact, vertical framing. Everyone speaks English only. No subtitles, no text."
-    },
-    {
-      "subjects": [
-        "kouassi",
-        "clarisse"
-      ],
-      "duration": "5 s (121 frames)",
-      "action": "The kitchen door of the luxury villa bursts open at night, cold white hallway light flooding in. Image 1 stands in the doorway with a cold smile, looking toward her son off-screen, one hand presenting Image 2 beside her, and says coldly in English: \"Yann, meet Clarisse. Your fiancée.\" Image 2 smiles confidently. Low angle, cold white backlight, the music cuts to a low drone. Hyper-realistic cinematic 3D CG, sharp detailed faces, natural eye contact, vertical framing. Everyone speaks English only. No subtitles, no text."
-    },
-    {
-      "subjects": [
-        "grace"
-      ],
-      "duration": "5 s (121 frames)",
-      "action": "Close-up of Image 1 in the villa kitchen at night, frozen and heartbroken, eyes full of tears looking toward the door. A champagne glass slips from her fingers and shatters on the tiled floor in slow motion. A single tear rolls down her cheek. Half warm amber light, half cold white light on her face. Silence, then one deep dramatic hit. No dialogue. Hyper-realistic cinematic 3D CG, sharp detailed faces, natural eye contact, vertical framing. Everyone speaks English only. No subtitles, no text."
-    }
-  ],
-  "hd_refine": true
+  {
+   "subjects": [
+    "ace",
+    "sherry"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 stares in disbelief toward the camera, mouth open. Beside him, Image 2 lifts her champagne glass to hide a tiny wicked smirk. Rack focus from his shocked face to her smirk. Gasps and murmurs, no dialogue. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "mia"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Bright morning, huge iron gates of a white tropical mansion with palm trees and fountains. Image 1 stands small at the gates holding a worn suitcase, looks up in awe, then says softly with determination: \"Mom... I'm finally inside.\" Low angle crane up revealing the giant mansion. Birds, fountain sounds. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text.",
+   "caption": "12 HOURS EARLIER"
+  },
+  {
+   "subjects": [
+    "mia"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Morning at the mansion gates. Close-up: Image 1 holds an old faded photo and squeezes her gold half-heart necklace, eyes wet but fierce. A soft female narrator says: \"Ten years ago, they fired my mother for a ring she never stole.\" Slow push in on her eyes. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "bobby",
+    "mia"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Grand marble entrance hall. The big front door swings open: Image 1 rushes in with a sandwich in his mouth, slips on the shiny marble, flails, catches himself on a statue, straightens his crooked bow tie and says: \"Welcome to Pineapple Manor! Don't touch anything. Seriously. Anything.\" Image 2 bites her lip to hold back a laugh. Handheld comedic camera. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "bobby"
+   ],
+   "duration": "3 s (73 frames)",
+   "action": "Marble entrance hall. Image 1 leans close to the camera like he is sharing a secret, whispers: \"The last maid lasted two days.\" then takes a big bite of his sandwich. Comedic slow zoom in. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "pina",
+    "mia"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Grand curved staircase with gold railings. Image 1 descends slowly like a queen, opening her gold fan, cold eyes on Image 2 below, and says: \"Rule one: you are invisible. Rule two: never touch my jewels.\" Image 2 lowers her head. Low angle tracking shot up the stairs. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "pina",
+    "mia"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Foot of the staircase. Image 1 stops inches from Image 2, lowers her fan, narrows her eyes at Image 2's face and necklace, and says slowly with suspicion: \"Where have I seen that face before?\" Image 2 holds her breath. Slow push in, tense silence. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "mia",
+    "ace"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Sunny service courtyard behind the mansion, crates of vegetables, delivery van. Image 1 shoves a crate of onions into the arms of Image 2 and says bossily: \"Finally, the delivery guy! You're late. Kitchen. Now.\" Image 2, in his perfect linen suit, raises his eyebrows, amused. Medium two-shot, slight handheld. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "ace",
+    "mia"
+   ],
+   "duration": "3 s (73 frames)",
+   "action": "Service courtyard. Image 1 holds the onion crate, grins with charm and says: \"Sure... boss.\" Image 2 walks away; he watches her go, smiling. Slow dolly in on his smile. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "bobby",
+    "mia"
+   ],
+   "duration": "3 s (73 frames)",
+   "action": "Service courtyard. Image 1 drops his sandwich in horror, grabs Image 2 by the shoulders and says in panic: \"That's the HEIR! You made the heir carry onions!\" Image 2 freezes, eyes wide. Fast comedic push in. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "sherry"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Front courtyard with fountain. A shiny pink sports car stops; Image 1 steps out filming herself with her pink phone, flips her stem, smiles sweetly and says: \"Hi besties! Engagement day with my king!\" Smooth tracking dolly beside her, golden light. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "sherry",
+    "mia"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Front courtyard. Image 1 lowers her phone and her smile instantly dies. She tosses her designer handbag into Image 2's arms and says coldly: \"Carry it. And don't breathe on it.\" Image 2 clenches her jaw. Over-the-shoulder shot. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "avo",
+    "mia"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Lush greenhouse full of roses, warm golden afternoon light, dust in the air. Image 1 is pruning roses; he turns, sees Image 2's gold half-heart necklace, his shears fall to the ground, and he says in a shaking voice: \"Where did you get that necklace?\" Slow dolly in on his face. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "mia",
+    "avo"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Greenhouse, golden light. Image 1 touches her necklace and says: \"It was my mother's.\" Image 2's eyes fill with fear; he grabs her wrist and whispers: \"Then leave this house. Tonight.\" Tight close-ups, shallow focus. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "pina",
+    "sherry"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Luxurious dressing room with gold mirrors and perfume bottles. Image 1 opens a red velvet box revealing a huge sparkling diamond ring and says proudly: \"My mother's ring. Tonight, it's yours.\" Image 2's eyes glitter with greed. Macro insert on the sparkling ring, then her face. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "sherry"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Dressing room at dusk, alone in front of a gold mirror. Image 1 looks at her own reflection, phone to her ear, and whispers with a cruel smile: \"Tonight, the maid goes down.\" Camera slowly moves from her reflection to her real face. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "ace",
+    "sherry",
+    "pina"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 3 raises her champagne glass on a small stage and announces: \"To my son Ace and his bride Sherry!\" Image 1 and Image 2 stand beside her; the crowd applauds. Slow crane down from the chandelier. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "ace",
+    "mia"
+   ],
+   "duration": "3 s (73 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Across the crowded room, Image 1's eyes find Image 2 serving drinks. Their eyes lock; the guests around them blur in slow motion. Romantic music swells. No dialogue. Slow push in. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "sherry"
+   ],
+   "duration": "3 s (73 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 notices the look, her sweet smile cracks, her jaw tightens and she squeezes her glass until it trembles. Close-up, no dialogue. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "pina"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 opens the red velvet box in front of everyone: it is empty. Her face drops, then she screams: \"The ring... THE RING IS GONE!\" The music stops abruptly; guests gasp. Snap zoom on her face. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "pina",
+    "mia"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 spins around, slams her fan shut and points at Image 2: \"YOU. Search her. NOW!\" Image 2 shakes her head, tray shaking. Guests part around them. Fast push in. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "bobby",
+    "mia"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 reluctantly pats Image 2's apron pocket, pulls out the huge sparkling diamond ring, stares at it, then at her, and says quietly: \"Mia... why is the ring in YOUR pocket?\" Image 2 goes pale. The whole room gasps. Slow push in. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "sherry"
+   ],
+   "duration": "3 s (73 frames)",
+   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 hides a satisfied smile behind her champagne glass. Extreme slow push in to her eyes. Tense silence. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  },
+  {
+   "subjects": [
+    "avo"
+   ],
+   "duration": "5 s (121 frames)",
+   "action": "Dark doorway at the edge of the ballroom, shadows, chandelier glow behind. Image 1 watches from the darkness, face grim, and whispers: \"It's happening again... just like ten years ago.\" Slow push in, then the light fades to black. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+  }
+ ]
 }

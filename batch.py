@@ -42,12 +42,25 @@ for number, shot in enumerate(EP["shots"], start=1):
     if path:
         final_name = os.path.join(OUTPUT_DIR, f"shot_{number:02d}.mp4")
         os.replace(path, final_name)
+        if shot.get("caption"):
+            import glob
+            fonts = glob.glob("/usr/share/fonts/**/DejaVuSans-Bold.ttf", recursive=True) + glob.glob("/usr/share/fonts/**/*Bold*.ttf", recursive=True)
+            if fonts:
+                tmp = final_name.replace(".mp4", "_cap.mp4")
+                vf = (f"drawtext=fontfile={fonts[0]}:text='{shot['caption']}':fontcolor=white:fontsize=h/24:"
+                      "x=(w-text_w)/2:y=h*0.12:box=1:boxcolor=black@0.45:boxborderw=14:enable='lt(t,2.5)'")
+                r = subprocess.run(["ffmpeg", "-y", "-i", final_name, "-vf", vf, "-c:v", "libx264", "-preset", "veryfast",
+                                    "-crf", "18", "-c:a", "copy", tmp], capture_output=True)
+                if r.returncode == 0 and os.path.exists(tmp):
+                    os.replace(tmp, final_name)
+                else:
+                    print("caption failed:", r.stderr[-300:])
         clips.append(final_name)
 list_path = os.path.join(WORK_DIR, "clips.txt")
 with open(list_path, "w") as f:
     for c in clips:
         f.write(f"file '{c}'\n")
-episode = os.path.join(OUTPUT_DIR, "episode_01.mp4")
+episode = os.path.join(OUTPUT_DIR, EP.get("episode_name", "episode_01") + ".mp4")
 subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", list_path, "-c:v", "libx264", "-preset", "veryfast",
                 "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", episode], check=False)
 print(f"\n🎬 EPISODE READY: {episode} ({len(clips)}/{total_shots} shots) exists={os.path.exists(episode)}")
