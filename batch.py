@@ -34,7 +34,7 @@ for number, shot in enumerate(EP["shots"], start=1):
         path, status = generate_msr(shot["action"], images[0], images[1], images[2], images[3],
                                     descs[0], descs[1], descs[2], descs[3], None, None, "", "",
                                     None, "", True, shot["duration"], EP.get("resolution", "480p (faster)"),
-                                    "9:16 Portrait", False, 8, int(shot.get("seed", 1000 + number + attempt)))
+                                    "9:16 Portrait", bool(EP.get("hd_refine", False)), 8, int(shot.get("seed", 1000 + number + attempt)))
         print(status)
         sys.stdout.flush()
         if path:
