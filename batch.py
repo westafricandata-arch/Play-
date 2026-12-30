@@ -19,19 +19,26 @@ def _asset(name):
 
 
 EP = json.load(open(_asset("shots.json"), encoding="utf-8"))
-CHARS = {k: _PILImage.open(_asset(v)).convert("RGB") for k, v in EP["characters"].items()}
-DESCS = EP["descriptions"]
+I2V = EP.get("mode") == "i2v"
+CHARS = {} if I2V else {k: _PILImage.open(_asset(v)).convert("RGB") for k, v in EP["characters"].items()}
+DESCS = EP.get("descriptions", {})
 clips = []
 total_shots = len(EP["shots"])
 for number, shot in enumerate(EP["shots"], start=1):
-    names = shot["subjects"]
+    names = shot.get("subjects", [])
     images = [CHARS[n] for n in names] + [None] * (4 - len(names))
     descs = [DESCS[n] for n in names] + [""] * (4 - len(names))
+    start = _PILImage.open(_asset(shot["image"])).convert("RGB") if I2V else None
     print(f"\n########## SHOT {number}/{total_shots} ##########")
     sys.stdout.flush()
     path, status = None, ""
     for attempt in range(2):
-        path, status = generate_msr(shot["action"], images[0], images[1], images[2], images[3],
+        if I2V:
+            path, status = generate_video(shot["action"], start, None, shot["duration"],
+                                          EP.get("resolution", "480p (recommended)") if attempt == 0 else "480p (recommended)",
+                                          "9:16 Portrait", 8, int(shot.get("seed", 1000 + number + attempt)))
+        else:
+          path, status = generate_msr(shot["action"], images[0], images[1], images[2], images[3],
                                     descs[0], descs[1], descs[2], descs[3], None, None, "", "",
                                     None, "", True, shot["duration"], EP.get("resolution", "480p (faster)"),
                                     "9:16 Portrait", bool(EP.get("hd_refine", False)), 8, int(shot.get("seed", 1000 + number + attempt)))

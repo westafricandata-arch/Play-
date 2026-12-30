@@ -1,332 +1,319 @@
 {
- "resolution": "480p (faster)",
- "hd_refine": true,
- "episode_name": "fruit_ep01",
- "characters": {
-  "mia": "mia.png",
-  "ace": "ace.png",
-  "pina": "pina.png",
-  "sherry": "sherry.png",
-  "bobby": "bobby.png",
-  "avo": "avo.png"
- },
- "descriptions": {
-  "mia": "Mangolia, a young adult maid with a ripe golden-orange mango head, big warm brown eyes, small leaf on top, light blue maid dress with white apron, gold half-heart necklace",
-  "ace": "Bartholomew 'Barty' Ananas the Third, a handsome young heir with a pineapple head, green spiky crown, short beard, ivory linen suit, white open shirt, silver watch",
-  "pina": "Dame Ophelia Ananas, a stern rich matriarch with an old pineapple head, tall green crown, cold eyes, emerald and gold embroidered gown, gold fan",
-  "sherry": "Cerise Von Glacé, a glamorous young woman with a glossy red cherry head and long green stem, red satin dress, diamond earrings, pink phone",
-  "bobby": "Banjo Wobblesworth, a clumsy funny butler with a yellow banana head, huge smile, crooked bow tie, black tailcoat, stained white apron, sandwich",
-  "avo": "Old Hassington, a wise old gardener with a wrinkled dark green avocado head, white mustache, straw hat, plaid shirt, dirty overalls, pruning shears"
- },
+ "mode": "i2v",
+ "resolution": "704p (high quality, slow)",
+ "episode_name": "fruit_ep01_v2",
  "shots": [
   {
-   "subjects": [
+   "duration": "5 s (121 frames)",
+   "chars": [
     "pina"
    ],
-   "duration": "3 s (73 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Extreme close-up: Image 1 snaps her gold fan shut, eyes blazing, points straight at the camera and screams: \"THIEF!\" Guests behind her gasp. Fast snap zoom in. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Dame Ophelia, old pineapple-headed matriarch with tall crown, emerald and gold gown, gold fan. Close-up of Ophelia, furious, arm raised pointing straight at the viewer, gold fan snapped shut.",
+   "action": "She jabs her finger forward and screams. Fast push in. Dame Ophelia (the old pineapple matriarch) speaks with a cold, elderly aristocratic British female voice, finishing the whole sentence calmly: \"THIEF!\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_01.jpg"
   },
   {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "mia"
    ],
-   "duration": "3 s (73 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 frozen holding a silver tray, the champagne glasses trembling, eyes wide with shock, whispers: \"It wasn't me...\" Guests stare and raise their phones. Quick whip pan onto her. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Medium shot of Mangolia frozen in the crowd holding a silver tray of champagne glasses, eyes wide with shock, fruit guests staring at her.",
+   "action": "The glasses tremble on her tray, she shakes her head, tears forming. Slow push in. Mangolia (the mango maid) speaks with a soft, warm young female voice, finishing the whole sentence calmly: \"It wasn't me... I swear, it wasn't me!\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_02.jpg"
   },
   {
-   "subjects": [
+   "duration": "5 s (121 frames)",
+   "chars": [
     "ace",
     "sherry"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 stares in disbelief, mouth open. Beside him, Image 2 lifts her champagne glass to hide a tiny wicked smirk. Rack focus from his shocked face to her smirk. Gasps and murmurs, no dialogue. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Barty, pineapple-headed young heir with short beard, ivory linen suit; Cerise, glossy red cherry-headed young woman with long stem, red satin dress, pink phone. Two-shot: Barty stunned with mouth open, Cerise beside him hiding a small wicked smirk behind her champagne glass.",
+   "action": "Barty stares in disbelief; Cerise slowly sips and smirks. Rack focus from Barty to Cerise. No dialogue, crowd gasps. Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_03.jpg"
   },
   {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Bright morning, huge iron gates of a white tropical mansion with palm trees and fountains. Image 1 stands small at the gates holding a worn suitcase, looks up in awe, then says softly with determination: \"Mom... I'm finally inside.\" Low angle crane up revealing the giant mansion. Birds, fountain sounds. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text.",
-   "caption": "12 HOURS EARLIER"
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: bright morning outside huge iron gates of a white tropical mansion with palm trees and a fountain. Characters: Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Mangolia alone, small, holding a worn suitcase, looking up at the mansion, seen from behind three-quarter.",
+   "action": "She takes a deep breath and steps toward the gates. Slow crane up revealing the giant mansion. Birds and fountain sounds. A soft young female narrator voice says slowly in English: \"Twelve hours earlier... I walked into the house that destroyed my mother.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_04.jpg"
   },
   {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Morning at the mansion gates. Close-up: Image 1 holds an old faded photo and squeezes her gold half-heart necklace, eyes wet but fierce. A soft female narrator says: \"Ten years ago, they fired my mother for a ring she never stole.\" Slow push in on her eyes. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: morning at the mansion gates, soft sunlight. Characters: Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Close-up of Mangolia holding an old faded photo, her other hand squeezing her gold half-heart necklace, eyes wet but determined.",
+   "action": "She looks at the photo, then up at the house with determination. Slow push in on her eyes. A soft young female narrator voice says slowly in English: \"They said she stole a ring. My mother never stole anything.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_05.jpg"
   },
   {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
     "bobby",
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Grand marble entrance hall. The big front door swings open: Image 1 rushes in with a sandwich in his mouth, slips on the shiny marble, flails, catches himself on a statue, straightens his crooked bow tie and says: \"I'm Banjo Wobblesworth, head butler. Don't touch anything!\" Image 2 bites her lip to hold back a laugh. Handheld comedic camera. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: grand marble entrance hall with statues and a sweeping staircase. Characters: Banjo, banana-headed butler, crooked bow tie, black tailcoat, stained apron; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Banjo bursting through the doorway mid-slip on the shiny floor, arms flailing, sandwich in hand, Mangolia standing politely by her suitcase.",
+   "action": "Banjo slips, grabs a statue, straightens his bow tie and smiles proudly; Mangolia holds back a laugh. Handheld comedic camera. Banjo (the banana butler) speaks with a nervous, high-pitched comedic male voice, finishing the whole sentence calmly: \"Welcome to Ananas Manor! I'm Banjo, the butler. Please, don't touch anything.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_06.jpg"
   },
   {
-   "subjects": [
-    "bobby"
-   ],
-   "duration": "3 s (73 frames)",
-   "action": "Marble entrance hall. Image 1 leans close to the camera like he is sharing a secret, whispers: \"The last maid lasted two days.\" then takes a big bite of his sandwich. Comedic slow zoom in. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
     "bobby",
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Huge busy mansion kitchen with copper pots and steam, fruit cooks (lemons, grapes) bustling in the background. Image 1 proudly shows Image 2 around, says: \"And this is the fancy china, never ever drop it.\" and immediately knocks over a tall stack of plates that shatter. He freezes. She covers her mouth. Wide shot, comedic timing. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: huge mansion kitchen with copper pots and steam, fruit cooks (lemons, grapes) working in the background. Characters: Banjo, banana-headed butler, crooked bow tie, black tailcoat, stained apron; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Banjo proudly presenting a tall stack of fancy porcelain plates to Mangolia.",
+   "action": "Banjo lectures her, then his elbow knocks the stack and the plates crash to the floor; he freezes in horror. Wide shot, comedic timing. Banjo (the banana butler) speaks with a nervous, high-pitched comedic male voice, finishing the whole sentence calmly: \"This china is two hundred years old. Never, ever drop it.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_07.jpg"
   },
   {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Dim servants' locker room, old wooden lockers. Image 1 opens a dusty locker and finds a name scratched inside the door. She traces it with her finger and whispers, shaken: \"Ines... Mom, you were here.\" Slow push in, soft emotional music. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: dim servants' locker room with old wooden lockers, a single warm lamp. Characters: Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Mangolia opening a dusty wooden locker, finding a name scratched inside the door.",
+   "action": "She traces the scratched name with her finger, her lip trembling. Slow push in, soft emotional music. Mangolia (the mango maid) speaks with a soft, warm young female voice, finishing the whole sentence calmly: \"Ines... Mom, you were really here.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_08.jpg"
   },
   {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
     "pina",
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Grand curved staircase with gold railings. Image 1 descends slowly like a queen, opening her gold fan, cold eyes on Image 2 below, and says: \"I am Dame Ophelia Ananas. Rule one: you are invisible. Rule two: never touch my jewels.\" Image 2 lowers her head. Low angle tracking shot. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: grand curved staircase with gold railings. Characters: Dame Ophelia, old pineapple-headed matriarch with tall crown, emerald and gold gown, gold fan; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Ophelia descending the stairs like a queen with her gold fan, Mangolia at the bottom with head lowered.",
+   "action": "Ophelia descends slowly, fanning herself, eyes cold. Low angle tracking shot. Dame Ophelia (the old pineapple matriarch) speaks with a cold, elderly aristocratic British female voice, finishing the whole sentence calmly: \"I am Dame Ophelia Ananas. In this house, maids are invisible. Never touch my jewels.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_09.jpg"
   },
   {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "pina",
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Foot of the staircase. Image 1 stops inches from Image 2, lowers her fan, narrows her eyes at Image 2's face and necklace, and says slowly with suspicion: \"Where have I seen that face before?\" Image 2 holds her breath. Slow push in, tense silence. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: foot of the grand staircase. Characters: Dame Ophelia, old pineapple-headed matriarch with tall crown, emerald and gold gown, gold fan; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Ophelia leaning close to Mangolia's face, studying her with narrowed eyes, Mangolia holding her breath.",
+   "action": "Ophelia lowers her fan and narrows her eyes. Tense silence, slow push in. Dame Ophelia (the old pineapple matriarch) speaks with a cold, elderly aristocratic British female voice, finishing the whole sentence calmly: \"Have we met before, girl? I know that face.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_10.jpg"
   },
   {
-   "subjects": [
-    "pina"
-   ],
-   "duration": "5 s (121 frames)",
-   "action": "Dark wood private study, portraits on the walls. Image 1 stands at the window holding an old golden phone to her ear and says in a low cold voice: \"The new maid. Find out who her mother was. Tonight.\" Slow dolly around her, ominous music. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "pina",
     "ace"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Sunlit breakfast terrace, long table with tropical fruit platters and silver teapots. Image 1 sips tea and says without looking up: \"You will marry Cerise tonight. We need her father's money.\" Image 2 clenches his jaw and stares at his plate. Slow dolly along the table. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: sunlit breakfast terrace, long table with fruit platters and silver teapots, ocean in the distance. Characters: Dame Ophelia, old pineapple-headed matriarch with tall crown, emerald and gold gown, gold fan; Barty, pineapple-headed young heir with short beard, ivory linen suit. Ophelia sipping tea at the head of the table, Barty sitting stiffly, staring at his plate.",
+   "action": "Ophelia speaks without looking up; Barty's jaw clenches. Slow dolly along the table. Dame Ophelia (the old pineapple matriarch) speaks with a cold, elderly aristocratic British female voice, finishing the whole sentence calmly: \"You marry Cerise tonight. Her father's money saves this family.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_11.jpg"
   },
   {
-   "subjects": [
+   "duration": "5 s (121 frames)",
+   "chars": [
+    "ace"
+   ],
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: sunlit breakfast terrace. Characters: Barty, pineapple-headed young heir with short beard, ivory linen suit. Close-up of Barty gripping his fork, angry and trapped.",
+   "action": "He drops the fork and looks away to the ocean. No dialogue, slow push in. Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_12.jpg"
+  },
+  {
+   "duration": "10 s (241 frames)",
+   "chars": [
     "mia",
     "ace"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Sunny service courtyard behind the mansion, crates of vegetables, delivery van, a fruit delivery driver unloading in the background. Image 1 shoves a crate of onions into the arms of Image 2 and says bossily: \"Finally, the delivery guy! You're late. Kitchen. Now.\" Image 2, in his perfect linen suit, raises his eyebrows, amused. Medium two-shot, slight handheld. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: sunny service courtyard behind the mansion, crates of vegetables, a fruit delivery driver unloading a van in the background. Characters: Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace; Barty, pineapple-headed young heir with short beard, ivory linen suit. Mangolia pushing a crate of onions into Barty's arms, Barty in his perfect linen suit looking amused.",
+   "action": "Mangolia talks bossily; Barty raises his eyebrows, amused, and holds the crate. Medium two-shot, slight handheld. Mangolia (the mango maid) speaks with a soft, warm young female voice, finishing the whole sentence calmly: \"Finally, the delivery guy! You're late. Take these onions to the kitchen.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_13.jpg"
   },
   {
-   "subjects": [
-    "ace",
-    "mia"
-   ],
-   "duration": "3 s (73 frames)",
-   "action": "Service courtyard. Image 1 holds the onion crate, grins with charm and says: \"Sure... boss.\" Image 2 walks away; he watches her go, smiling. Slow dolly in on his smile. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
     "bobby",
     "mia"
    ],
-   "duration": "3 s (73 frames)",
-   "action": "Service courtyard. Image 1 drops his sandwich in horror, grabs Image 2 by the shoulders and says in panic: \"That was Bartholomew Ananas the Third!\" Image 2 freezes, eyes wide. Fast comedic push in. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: sunny service courtyard. Characters: Banjo, banana-headed butler, crooked bow tie, black tailcoat, stained apron; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Banjo grabbing Mangolia by the shoulders in panic, sandwich dropped on the ground.",
+   "action": "Banjo panics and shakes her gently; she freezes, eyes wide. Fast comedic push in. Banjo (the banana butler) speaks with a nervous, high-pitched comedic male voice, finishing the whole sentence calmly: \"That was Bartholomew Ananas the Third! The heir! You made the heir carry onions!\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_14.jpg"
   },
   {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
     "ace",
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Rooftop terrace at sunset overlooking the ocean. Image 2 bows awkwardly and says: \"Sir, I am so sorry about the onions.\" Image 1 laughs softly and says: \"Call me Barty. You're the first person here who talks to me like a normal guy.\" Warm golden backlight, slow orbit around them. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: rooftop terrace at golden sunset overlooking the ocean. Characters: Barty, pineapple-headed young heir with short beard, ivory linen suit; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Barty and Mangolia standing close at the railing, golden backlight, she looks embarrassed, he smiles.",
+   "action": "Barty smiles gently; she looks down shyly, the breeze moves her apron. Slow orbit around them, romantic music. Barty (the young pineapple heir) speaks with a warm, deep young male voice, finishing the whole sentence calmly: \"Nobody here talks to me like a normal person. Please, don't stop.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_15.jpg"
   },
   {
-   "subjects": [
-    "ace",
-    "mia"
-   ],
-   "duration": "5 s (121 frames)",
-   "action": "Rooftop terrace at sunset. Image 1 steps closer, looks into Image 2's eyes and says gently: \"Don't stop doing that.\" She smiles shyly and looks away. A breeze moves her apron. Slow push in, romantic music. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "sherry"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Front courtyard with fountain. A shiny pink sports car stops; Image 1 steps out filming herself with her pink phone, flips her stem, smiles sweetly and says: \"Hi besties! Cerise Von Glacé here, engagement day with my king!\" Smooth tracking dolly beside her. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: front courtyard with a fountain and a shiny pink sports car. Characters: Cerise, glossy red cherry-headed young woman with long stem, red satin dress, pink phone. Cerise stepping out of the pink car filming herself with her pink phone, big sweet smile.",
+   "action": "She waves at her phone camera, flips her stem and blows a kiss. Tracking dolly beside her. Cerise (the cherry fiancee) speaks with a sugary, bubbly young female voice that turns icy, finishing the whole sentence calmly: \"Hi besties! Cerise Von Glace here. Engagement day with my king!\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_16.jpg"
   },
   {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "sherry",
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Front courtyard. Image 1 lowers her phone and her smile instantly dies. She tosses her designer handbag into Image 2's arms and says coldly: \"Carry it. And don't breathe on it.\" Image 2 clenches her jaw. Over-the-shoulder shot. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: front courtyard with fountain. Characters: Cerise, glossy red cherry-headed young woman with long stem, red satin dress, pink phone; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Cerise lowering her phone with a cold face, tossing a designer handbag into Mangolia's arms.",
+   "action": "Her smile dies instantly; Mangolia catches the bag and clenches her jaw. Over-the-shoulder shot. Cerise (the cherry fiancee) speaks with a sugary, bubbly young female voice that turns icy, finishing the whole sentence calmly: \"Carry this. And don't breathe on it.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_17.jpg"
   },
   {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
     "sherry",
     "bobby"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Mansion hallway with tall mirrors. Image 1 whispers into her phone: \"Once the ring is mine, the maid takes the blame.\" Behind her, Image 2 walks in carrying a tray, hears it and drops the tray with a crash. She slowly turns. Rack focus from her to him. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: mansion hallway with tall gold mirrors. Characters: Cerise, glossy red cherry-headed young woman with long stem, red satin dress, pink phone; Banjo, banana-headed butler, crooked bow tie, black tailcoat, stained apron. Cerise in the foreground whispering into her pink phone, Banjo behind her in the background carrying a tray.",
+   "action": "Cerise whispers; behind her Banjo hears it and drops his tray with a crash, she slowly turns around. Rack focus from her to him. Cerise (the cherry fiancee) speaks with a sugary, bubbly young female voice that turns icy, finishing the whole sentence calmly: \"Tonight the ring is mine. And the little maid takes the blame.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_18.jpg"
   },
   {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "sherry",
     "bobby"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Mansion hallway. Image 1 walks up to Image 2, straightens his crooked bow tie with a sweet smile and whispers: \"Say one word, banana, and you're smoothie.\" Image 2 gulps and nods fast. Tight close-up two-shot, menacing music. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: mansion hallway with tall gold mirrors. Characters: Cerise, glossy red cherry-headed young woman with long stem, red satin dress, pink phone; Banjo, banana-headed butler, crooked bow tie, black tailcoat, stained apron. Cerise straightening Banjo's crooked bow tie with a menacing sweet smile, Banjo sweating.",
+   "action": "She fixes his bow tie slowly; Banjo gulps and nods fast. Tight close-up two-shot, menacing music. Cerise (the cherry fiancee) speaks with a sugary, bubbly young female voice that turns icy, finishing the whole sentence calmly: \"Say one word, banana, and you're a smoothie.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_19.jpg"
   },
   {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
     "avo",
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Lush greenhouse full of roses, warm golden afternoon light, dust in the air. Image 1 is pruning roses; he turns, sees Image 2's gold half-heart necklace, his shears fall to the ground, and he says in a shaking voice: \"Where did you get that necklace?\" Slow dolly in on his face. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: lush greenhouse full of roses, warm golden afternoon light, dust in the air. Characters: Old Hassington, wrinkled avocado-headed gardener, white mustache, straw hat, overalls; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Old Hassington holding pruning shears, staring in shock at Mangolia's gold half-heart necklace.",
+   "action": "His shears fall to the ground; Mangolia touches her necklace. Slow dolly in on his face. Old Hassington (the avocado gardener) speaks with a raspy, slow old male voice, finishing the whole sentence calmly: \"That necklace... where did you get that necklace?\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_20.jpg"
   },
   {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
+    "avo",
+    "mia"
+   ],
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: lush greenhouse, golden light. Characters: Old Hassington, wrinkled avocado-headed gardener, white mustache, straw hat, overalls; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Old Hassington gripping Mangolia's wrist, leaning in urgently, Mangolia stunned.",
+   "action": "He whispers urgently, looking around nervously. Tight close-ups, heartbeat sound. Old Hassington (the avocado gardener) speaks with a raspy, slow old male voice, finishing the whole sentence calmly: \"Your mother never stole that ring. She saw who did. Leave tonight.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_21.jpg"
+  },
+  {
+   "duration": "8 s (193 frames)",
+   "chars": [
+    "pina",
+    "sherry"
+   ],
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: luxurious dressing room with gold mirrors and perfume bottles. Characters: Dame Ophelia, old pineapple-headed matriarch with tall crown, emerald and gold gown, gold fan; Cerise, glossy red cherry-headed young woman with long stem, red satin dress, pink phone. Ophelia holding an open red velvet box with a huge sparkling diamond ring, Cerise beside her with greedy glittering eyes.",
+   "action": "Ophelia presents the ring proudly; Cerise's eyes glitter. Slow push in on the ring, then her face. Dame Ophelia (the old pineapple matriarch) speaks with a cold, elderly aristocratic British female voice, finishing the whole sentence calmly: \"My mother's diamond. Tonight, it's yours.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_22.jpg"
+  },
+  {
+   "duration": "8 s (193 frames)",
+   "chars": [
+    "ace",
+    "sherry",
+    "pina"
+   ],
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Barty, pineapple-headed young heir with short beard, ivory linen suit; Cerise, glossy red cherry-headed young woman with long stem, red satin dress, pink phone; Dame Ophelia, old pineapple-headed matriarch with tall crown, emerald and gold gown, gold fan. Ophelia on a small stage raising her champagne glass, Barty and Cerise standing beside her, guests applauding.",
+   "action": "Ophelia raises her glass; the fruit crowd applauds. Slow crane down from the chandelier. Dame Ophelia (the old pineapple matriarch) speaks with a cold, elderly aristocratic British female voice, finishing the whole sentence calmly: \"To my son Bartholomew, and his bride, Cerise!\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_23.jpg"
+  },
+  {
+   "duration": "8 s (193 frames)",
+   "chars": [
+    "pina",
+    "avo"
+   ],
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Dame Ophelia, old pineapple-headed matriarch with tall crown, emerald and gold gown, gold fan; Old Hassington, wrinkled avocado-headed gardener, white mustache, straw hat, overalls. By a marble column, Ophelia facing Old Hassington in his gardener clothes, icy tension between them.",
+   "action": "They stare each other down; the music fades. Tense close-up two-shot. Ophelia hisses: \"I fired you once, Hassington.\" He answers calmly: \"You fired the wrong person.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_24.jpg"
+  },
+  {
+   "duration": "5 s (121 frames)",
+   "chars": [
+    "ace",
+    "mia"
+   ],
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Barty, pineapple-headed young heir with short beard, ivory linen suit; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Barty across the crowded ballroom looking at Mangolia who holds a tray, their eyes locked, guests blurred.",
+   "action": "Their eyes lock, the crowd moves in slow motion around them. Romantic music swells. No dialogue. Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_25.jpg"
+  },
+  {
+   "duration": "8 s (193 frames)",
+   "chars": [
+    "sherry",
     "mia",
-    "avo"
+    "ace"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Greenhouse, golden light. Image 1 touches her necklace and says: \"It was my mother's. Ines.\" Image 2's eyes fill with emotion; he says: \"I'm Hassington. I knew Ines.\" Tight close-ups, shallow focus. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Cerise, glossy red cherry-headed young woman with long stem, red satin dress, pink phone; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace; Barty, pineapple-headed young heir with short beard, ivory linen suit. Cerise tipping red wine onto Mangolia's white apron, Barty stepping in between them.",
+   "action": "Wine splashes in slow motion; Mangolia stands humiliated; Barty steps in firmly. Cerise says sweetly: \"Oops. Clumsy servants.\" Barty says firmly: \"Enough, Cerise.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_26.jpg"
   },
   {
-   "subjects": [
-    "avo",
-    "mia"
-   ],
-   "duration": "5 s (121 frames)",
-   "action": "Greenhouse, golden light. Image 1 grabs Image 2's wrist and whispers urgently: \"Your mother didn't steal that ring. She saw who did. Leave this house tonight.\" Image 2 stares, stunned. Slow push in, heartbeat sound. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
-    "pina",
-    "sherry"
-   ],
-   "duration": "5 s (121 frames)",
-   "action": "Luxurious dressing room with gold mirrors and perfume bottles. Image 1 opens a red velvet box revealing a huge sparkling diamond ring and says proudly: \"My mother's ring. Tonight, it's yours.\" Image 2's eyes glitter with greed. Macro insert on the sparkling ring, then her face. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
-    "sherry"
-   ],
-   "duration": "5 s (121 frames)",
-   "action": "Dressing room at dusk, alone in front of a gold mirror. Image 1 looks at her own reflection, phone to her ear, and whispers with a cruel smile: \"Tonight, the maid goes down.\" Camera slowly moves from her reflection to her real face. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
-    "ace",
-    "sherry",
+   "duration": "8 s (193 frames)",
+   "chars": [
     "pina"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 3 raises her champagne glass on a small stage and announces: \"To my son Bartholomew and his bride Cerise!\" Image 1 and Image 2 stand beside her; the crowd applauds. Slow crane down from the chandelier. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Dame Ophelia, old pineapple-headed matriarch with tall crown, emerald and gold gown, gold fan. Ophelia holding an open red velvet box that is empty, face frozen in shock, guests around her.",
+   "action": "Her face drops, the music stops abruptly, guests gasp. Snap zoom on her face. Dame Ophelia (the old pineapple matriarch) speaks with a cold, elderly aristocratic British female voice, finishing the whole sentence calmly: \"The ring... THE RING IS GONE!\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_27.jpg"
   },
   {
-   "subjects": [
-    "pina",
-    "avo"
-   ],
-   "duration": "5 s (121 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. By a marble column, Image 1 spots Image 2 in his gardener clothes and hisses: \"I fired you once, Hassington.\" He answers calmly: \"You fired the wrong person, Ophelia.\" Tense close-up two-shot, music drops. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
-    "bobby"
-   ],
-   "duration": "3 s (73 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 hides behind a big potted palm stuffing tiny canapés into his mouth, sees the camera and freezes mid-chew. Comedic quick zoom. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
-    "ace",
-    "mia"
-   ],
-   "duration": "3 s (73 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Across the crowded room, Image 1's eyes find Image 2 serving drinks. Their eyes lock; the guests around them blur in slow motion. Romantic music swells. No dialogue. Slow push in. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
-    "sherry"
-   ],
-   "duration": "3 s (73 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 notices the look, her sweet smile cracks, her jaw tightens and she squeezes her glass until it trembles. Close-up, no dialogue. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
-    "sherry",
-    "mia"
-   ],
-   "duration": "5 s (121 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 walks past Image 2 and 'accidentally' tips her red wine all over Image 2's white apron, then says loudly: \"Oops. Clumsy servants.\" Guests snicker. Image 2 stands soaked and humiliated. Medium shot, slow motion splash. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
-    "ace",
-    "sherry",
-    "mia"
-   ],
-   "duration": "5 s (121 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 steps between them, hands Image 3 his handkerchief, and says firmly to Image 2: \"Enough, Cerise.\" Image 2's face goes cold with fury. Guests whisper. Low angle hero shot on him. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
-    "pina"
-   ],
-   "duration": "5 s (121 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 opens the red velvet box in front of everyone: it is empty. Her face drops, then she screams: \"The ring... THE RING IS GONE!\" The music stops abruptly; guests gasp. Snap zoom on her face. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
-  },
-  {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "pina",
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 spins around, slams her fan shut and points at Image 2: \"Ten years ago, a maid robbed me. Search her. NOW!\" Image 2 shakes her head, tray shaking. Guests part around them. Fast push in. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Dame Ophelia, old pineapple-headed matriarch with tall crown, emerald and gold gown, gold fan; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Ophelia spinning toward Mangolia, pointing at her with the gold fan, guests parting around them.",
+   "action": "She points and shouts; Mangolia shakes her head, her tray shaking. Fast push in. Dame Ophelia (the old pineapple matriarch) speaks with a cold, elderly aristocratic British female voice, finishing the whole sentence calmly: \"You! Search her. Now!\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_28.jpg"
   },
   {
-   "subjects": [
+   "duration": "10 s (241 frames)",
+   "chars": [
     "bobby",
     "mia"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 reluctantly pats Image 2's apron pocket, pulls out the huge sparkling diamond ring, stares at it, then at her, and says quietly: \"Mangolia... why is the ring in YOUR pocket?\" Image 2 goes pale. The whole room gasps. Slow push in. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Banjo, banana-headed butler, crooked bow tie, black tailcoat, stained apron; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Banjo holding up a huge sparkling diamond ring he just pulled from Mangolia's apron pocket, Mangolia pale with shock.",
+   "action": "Banjo stares at the ring, then at her; the whole room gasps. Slow push in. Banjo (the banana butler) speaks with a nervous, high-pitched comedic male voice, finishing the whole sentence calmly: \"Mangolia... why is the ring in your pocket?\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_29.jpg"
   },
   {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "ace",
     "mia"
    ],
-   "duration": "3 s (73 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 looks at Image 2 with heartbreak and says quietly: \"Tell me you didn't.\" Tears fill her eyes. Close-up, shallow focus. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Barty, pineapple-headed young heir with short beard, ivory linen suit; Mangolia, mango-headed young maid in light blue dress, white apron, gold half-heart necklace. Barty facing Mangolia, heartbroken, Mangolia in tears.",
+   "action": "He speaks quietly, she shakes her head crying. Close-up, shallow focus. Barty says: \"Tell me you didn't do this.\" Mangolia sobs: \"I didn't!\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_30.jpg"
   },
   {
-   "subjects": [
+   "duration": "5 s (121 frames)",
+   "chars": [
     "sherry"
    ],
-   "duration": "3 s (73 frames)",
-   "action": "Night engagement party in a palatial tropical ballroom: crystal chandeliers, gold and white marble, string quartet, elegant fruit guests (apples, grapes, lemons, kiwis) in gowns and tuxedos. Image 1 hides a satisfied smile behind her champagne glass. Extreme slow push in to her eyes. Tense silence. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: palatial tropical ballroom at night, crystal chandeliers, gold and white marble, crowd of elegant anthropomorphic fruit guests (apples, grapes, lemons, kiwis, plums) in gowns and tuxedos. Characters: Cerise, glossy red cherry-headed young woman with long stem, red satin dress, pink phone. Close-up of Cerise hiding a satisfied smile behind her champagne glass.",
+   "action": "Extreme slow push in to her eyes. Tense silence, no dialogue. Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_31.jpg"
   },
   {
-   "subjects": [
+   "duration": "8 s (193 frames)",
+   "chars": [
     "avo"
    ],
-   "duration": "5 s (121 frames)",
-   "action": "Dark doorway at the edge of the ballroom, shadows, chandelier glow behind. Image 1 watches from the darkness, face grim, and whispers: \"It's happening again... just like ten years ago.\" Slow push in, then the light fades to black. Fruit world: every background character, extra and passer-by is also an anthropomorphic fruit or vegetable, no humans anywhere. Pixar-quality cinematic 3D animation, anthropomorphic fruit characters with expressive faces and real acting, detailed set and wardrobe, characters look at each other when they talk, vertical framing. Everyone speaks English only, clear voices. No subtitles, no text."
+   "image_prompt": "Pixar-quality cinematic 3D animation, anthropomorphic fruit characters, every background character is a fruit, warm cinematic lighting, vertical 9:16 frame, clean image without any lettering or logos. Scene: dark doorway at the edge of the ballroom, deep shadows, chandelier glow behind. Characters: Old Hassington, wrinkled avocado-headed gardener, white mustache, straw hat, overalls. Old Hassington half in shadow, watching, face grim.",
+   "action": "He whispers to himself, then the light slowly fades to black. Slow push in. Old Hassington (the avocado gardener) speaks with a raspy, slow old male voice, finishing the whole sentence calmly: \"It's happening again. Just like ten years ago.\" Smooth natural motion, faces and bodies stay exactly as in the first frame, stable identity, expressive acting, clear English dialogue, cinematic sound design.",
+   "image": "start_32.jpg"
   }
  ]
 }
