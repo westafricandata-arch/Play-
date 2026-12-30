@@ -1,0 +1,62 @@
+{
+  "resolution": "480p (faster)",
+  "characters": {
+    "grace": "grace.png",
+    "yann": "yann.png",
+    "kouassi": "kouassi.png",
+    "clarisse": "clarisse.png"
+  },
+  "descriptions": {
+    "grace": "Grace, a 24-year-old Ivorian woman, light blue maid dress with a white apron, black twists in a low bun",
+    "yann": "Yann, a tall 28-year-old Ivorian man, short fade haircut, thin beard, ivory suit with a white open-collar shirt",
+    "kouassi": "Madame Kouassi, a stern 55-year-old Ivorian woman, emerald green and gold boubou with a tall emerald head wrap and gold jewelry",
+    "clarisse": "Clarisse, a glamorous 26-year-old Ivorian woman, long straight black hair, red satin evening dress"
+  },
+  "shots": [
+    {
+      "subjects": ["grace"],
+      "duration": "5 s (121 frames)",
+      "action": "Night gala in the grand living room of a luxury villa in Cocody, Abidjan: crystal chandelier, white marble floor, elegant blurred guests in evening wear and colorful boubous. Image 1 walks carefully through the crowd carrying a silver tray full of champagne glasses. Hyper-realistic cinematic 3D CG, warm golden chandelier light, rim light, slow push in, vertical framing. A soft young female voice-over says in French: \"Je m'appelle Grâce. Ce soir-là, ma vie a basculé.\" Party chatter, clinking glasses, soft elegant afro groove. No subtitles, no text."
+    },
+    {
+      "subjects": ["grace", "yann"],
+      "duration": "8 s (193 frames)",
+      "action": "Same luxury villa gala at night, crystal chandelier, blurred guests. Image 2 turns suddenly and bumps into Image 1; champagne splashes across his ivory jacket. Image 1, horrified, says in French: \"Pardon monsieur, pardon !\" Image 2 looks at the stain, then smiles kindly and says in French: \"C'est rien. C'est que du champagne.\" Hyper-realistic cinematic 3D CG, warm golden light, medium shot. Splash sound, the crowd gasps softly. No subtitles, no text."
+    },
+    {
+      "subjects": ["kouassi", "grace"],
+      "duration": "5 s (121 frames)",
+      "action": "Same luxury villa gala at night. Low-angle shot: Image 1 strides through the guests toward Image 2, furious, points at the door and says angrily in French: \"Toi ! Tu es renvoyée !\" Image 2 lowers her eyes, holding an empty silver tray. Hyper-realistic cinematic 3D CG, hard warm light from above. The room falls silent, a low tense note. No subtitles, no text."
+    },
+    {
+      "subjects": ["yann", "kouassi"],
+      "duration": "5 s (121 frames)",
+      "action": "Same luxury villa gala at night. Image 1 steps forward between his mother Image 2 and the maid, raises one hand calmly and says firmly in French: \"Maman, arrête. C'est moi qui l'ai bousculée.\" Image 2 freezes, her anger turning to surprise. Guests gasp and whisper. Hyper-realistic cinematic 3D CG, warm golden light, rim light, slow push in on Image 1. No subtitles, no text."
+    },
+    {
+      "subjects": ["grace"],
+      "duration": "5 s (121 frames)",
+      "action": "Close-up of Image 1 at the luxury villa gala at night, golden chandelier bokeh behind her. Her eyes widen with shock as she realizes the truth. She whispers to herself in French: \"C'est le fils de Madame ?\" Hyper-realistic cinematic 3D CG, Rembrandt lighting, shallow depth of field, very slow push in. A single dramatic piano note, then silence. No subtitles, no text."
+    },
+    {
+      "subjects": ["grace", "yann"],
+      "duration": "8 s (193 frames)",
+      "action": "Large kitchen of the luxury villa late at night, tropical rain streaming down the window, palm leaves outside, one warm amber pendant lamp, wooden cabinets. Image 1 washes champagne glasses at the sink. Image 2, jacket off, white shirt sleeves rolled up, walks in, picks up a towel and says softly in French: \"Je peux t'aider ?\" Image 1 laughs and says in French: \"Le fils du patron qui fait la vaisselle ?\" Hyper-realistic cinematic 3D CG, warm amber light against cool blue rain light. Rain, running water, tender kora melody. No subtitles, no text."
+    },
+    {
+      "subjects": ["yann", "grace"],
+      "duration": "8 s (193 frames)",
+      "action": "Same villa kitchen at night, rain shadows on the wall. Image 1 (white shirt, sleeves rolled up) and Image 2 stand close at the sink; their fingers touch on the same champagne glass. Image 1 looks into her eyes and says gently in French: \"Depuis Paris, personne ne m'a fait rire comme toi.\" He slowly leans closer, their faces almost touching, no kiss. Hyper-realistic cinematic 3D CG, warm amber light, shallow depth of field. Soft romantic music swells. No subtitles, no text."
+    },
+    {
+      "subjects": ["kouassi", "clarisse"],
+      "duration": "5 s (121 frames)",
+      "action": "The kitchen door of the luxury villa bursts open at night, cold white hallway light flooding in. Image 1 stands in the doorway with a cold smile, one hand presenting Image 2 beside her, and says coldly in French: \"Yann ! Je te présente Clarisse. Ta fiancée.\" Image 2 smiles confidently. Hyper-realistic cinematic 3D CG, low angle, cold white backlight. The music cuts off, a cold low drone. No subtitles, no text."
+    },
+    {
+      "subjects": ["grace"],
+      "duration": "5 s (121 frames)",
+      "action": "Close-up of Image 1 in the villa kitchen at night, frozen and heartbroken, eyes full of tears. A champagne glass slips from her fingers and shatters on the tiled floor in slow motion. A single tear rolls down her cheek. Hyper-realistic cinematic 3D CG, half warm amber light, half cold white light on her face. Silence, then one deep dramatic hit. No dialogue. No subtitles, no text."
+    }
+  ]
+}
